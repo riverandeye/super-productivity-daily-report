@@ -1,5 +1,5 @@
 /*
- * Pure data helpers for the Daily Report plugin.
+ * Pure data helpers for the Done Calendar plugin.
  * No DOM, no PluginAPI: the build inlines this file into index.html, and the
  * tests load it in Node.
  */

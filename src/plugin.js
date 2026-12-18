@@ -1,4 +1,4 @@
-// Daily Report: host-side entry points. The UI lives in index.html.
+// Done Calendar: host-side entry points. The UI lives in index.html.
 // The app adds a menu entry for the iframe view on its own; this adds a
 // header button and a (user-assignable) keyboard shortcut.
 PluginAPI.registerHeaderButton({
